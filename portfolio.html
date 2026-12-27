@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="description" content="Kailash G S - Associate Software Engineer specializing in web tools, email infrastructure, and frontend development.">
-<meta name="keywords" content="Kailash G S, Associate Software Engineer, Web Developer, Email Tools, SMTP, JavaScript Developer">
+<meta name="description" content="Kailash G S - Performance Marketer specializing in Meta Ads, Google Ads, analytics and conversion tracking.">
+<meta name="keywords" content="Kailash G S, Performance Marketer, Meta Ads, Google Ads, Google Analytics 4, ROAS, Lead Generation">
 <meta name="author" content="Kailash G S">
 <title>Kailash G S - Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
@@ -394,6 +394,54 @@ footer span{color:var(--c1);}
 .rvr{opacity:0;transform:translateX(40px);transition:opacity .8s,transform .8s;}
 .rv.show,.rvl.show,.rvr.show{opacity:1;transform:translate(0,0);}
 
+/* ===== CASE STUDIES ===== */
+.csi{font-size:1.05rem;color:var(--muted);max-width:620px;line-height:1.8;margin-bottom:1rem;}
+.cs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem;margin-top:3rem;}
+.cs-card{border:1px solid rgba(255,255,255,.07);border-radius:20px;padding:2rem;background:rgba(255,255,255,.02);position:relative;overflow:hidden;transition:opacity .8s,border-color .4s,transform .4s,box-shadow .4s;}
+.cs-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(to bottom,var(--c1),var(--c5));}
+.cs-card:hover{border-color:rgba(255,107,53,.3);transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,.35);}
+.cs-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;}
+.cs-tag{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--c1);background:rgba(255,107,53,.08);border:1px solid rgba(255,107,53,.2);padding:.2rem .8rem;border-radius:20px;}
+.cs-res{font-family:'Syne',sans-serif;font-weight:800;font-size:1.15rem;color:var(--c1);}
+.cs-title{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:700;margin-bottom:1.1rem;}
+.cs-step{display:grid;grid-template-columns:96px 1fr;gap:.9rem;padding:.85rem 0;border-top:1px solid rgba(255,255,255,.06);}
+.cs-lab{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);padding-top:.25rem;}
+.cs-step p{font-size:.9rem;color:#999;line-height:1.75;}
+.cs-fix .cs-lab{color:var(--c1);}
+.cs-win .cs-lab{color:#2ecc9a;}
+.cs-win p{color:#ddd;}
+.ach-link-btn{cursor:none;display:inline-block;text-decoration:none;background:rgba(255,107,53,.1);border:1px solid rgba(255,107,53,.35);color:var(--c1);font-family:'Syne',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:.55rem 1.1rem;border-radius:20px;white-space:nowrap;transition:background .3s,color .3s,transform .3s;}
+.ach-link-btn:hover{background:var(--c1);color:#fff;transform:translateY(-2px);}
+.skills-grid .card:nth-child(10){transition-delay:.95s;}
+.skills-grid .card:nth-child(11){transition-delay:1.05s;}
+.skills-grid .card:nth-child(12){transition-delay:1.15s;}
+@media(max-width:1024px){
+  .cs-grid{grid-template-columns:1fr;}
+  nav{padding:1.2rem 2rem;}
+  .nm{gap:1.4rem;}
+  .nm a{font-size:.75rem;}
+}
+@media(max-width:640px){
+  .cs-card{padding:1.4rem;}
+  .cs-step{grid-template-columns:1fr;gap:.3rem;}
+  .cs-title{font-size:1.05rem;}
+}
+.card-10 .back::before{background:linear-gradient(90deg,transparent,#00acc1,#00acc1,#00acc1,transparent);}
+.card-10 .circle.c1{background:#00acc1;width:110px;height:110px;top:-25px;left:-25px;}
+.card-10 .circle.c2{background:#00838f;width:170px;height:170px;top:70px;left:40px;}
+.card-10 .circle.c3{background:#4dd0e1;width:45px;height:45px;top:15px;left:170px;}
+.card-10 .badge{color:#80deea;}
+.card-11 .back::before{background:linear-gradient(90deg,transparent,#7cb342,#7cb342,#7cb342,transparent);}
+.card-11 .circle.c1{background:#7cb342;width:110px;height:110px;top:-25px;left:-25px;}
+.card-11 .circle.c2{background:#558b2f;width:170px;height:170px;top:70px;left:40px;}
+.card-11 .circle.c3{background:#aed581;width:45px;height:45px;top:15px;left:170px;}
+.card-11 .badge{color:#c5e1a5;}
+.card-12 .back::before{background:linear-gradient(90deg,transparent,#ff7043,#ff7043,#ff7043,transparent);}
+.card-12 .circle.c1{background:#ff7043;width:110px;height:110px;top:-25px;left:-25px;}
+.card-12 .circle.c2{background:#d84315;width:170px;height:170px;top:70px;left:40px;}
+.card-12 .circle.c3{background:#ffab91;width:45px;height:45px;top:15px;left:170px;}
+.card-12 .badge{color:#ffccbc;}
+
 /* ===== RESPONSIVE ===== */
 
 /* Tablet landscape */
@@ -538,7 +586,7 @@ window.addEventListener('DOMContentLoaded', function(){
     var hcta = document.querySelector('.hcta');
     var stats= document.querySelectorAll('.hstats .hstat');
     var tagDot = document.querySelector('.htag .tag-dot');
-    var subText = 'Performance marketer with a technical foundation, specializing in Meta Ads, Google Ads, and data-driven campaign optimization. I leverage analytics, audience insights, and continuous testing to maximize ROI, scale conversions, and drive measurable business growth.';
+    var subText = hsub.textContent.trim();
 
     /* ---- helper: fade-up ---- */
     function fadeUp(el, delay){
@@ -640,7 +688,7 @@ window.addEventListener('DOMContentLoaded', function(){
     requestAnimationFrame(curTick);
   }
   curTick();
-  document.querySelectorAll('a,button,.card,.project-card,.SBtn,.ach-thumb,.ach-proof-btn,.lightbox-nav,.lightbox-close').forEach(function(el){
+  document.querySelectorAll('a,button,.card,.project-card,.SBtn,.ach-thumb,.ach-proof-btn,.ach-link-btn,.lightbox-nav,.lightbox-close').forEach(function(el){
     el.addEventListener('mouseenter',function(){ if(cr){cr.style.width='56px';cr.style.height='56px';} });
     el.addEventListener('mouseleave',function(){ if(cr){cr.style.width='38px';cr.style.height='38px';} });
   });
@@ -850,6 +898,7 @@ window.addEventListener('DOMContentLoaded', function(){
 <div class="mob-nav">
   <a href="#experience">Experience</a>
   <a href="#achievements">Achievements</a>
+  <a href="#case-studies">Case Studies</a>
   <a href="#skills">Skills</a>
   <a href="#projects">Projects</a>
   <a href="#education">Education</a>
@@ -862,6 +911,7 @@ window.addEventListener('DOMContentLoaded', function(){
   <ul class="nm">
     <li><a href="#experience">Experience</a></li>
     <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#education">Education</a></li>
@@ -894,7 +944,7 @@ window.addEventListener('DOMContentLoaded', function(){
       <span class="ac"> G S</span>
     </h1>
     <div class="htag"><span class="tag-dot"></span>Performance Marketer</div>
-    <p class="hsub">Performance marketer with a technical foundation, specializing in Meta Ads, Google Ads, and data-driven campaign optimization. I leverage analytics, audience insights, and continuous testing to maximize ROI, scale conversions, and drive measurable business growth.</p>
+    <p class="hsub">Performance marketer with 2+ years of experience managing paid search and paid social campaigns across Google Ads and Meta Ads. Cut lead costs by over 40% for a consultancy while improving lead quality, and sustained a monthly return on ad spend (ROAS) of about 4× for an e-commerce client.</p>
     <div class="hcta">
       <a href="#achievements" class="btn bp">My Achievements</a>
       <a href="#contact" class="btn bo">Get In Touch</a>
@@ -902,9 +952,9 @@ window.addEventListener('DOMContentLoaded', function(){
     <div class="hstats">
       <div class="hstat"><span class="hico">📈</span><span class="hstat-label"><span class="hval">4.77x</span> ROAS Achieved</span></div>
       <div class="hstat"><span class="hico">💰</span><span class="hstat-label"><span class="hval">80.9%</span> Revenue Growth</span></div>
-      <div class="hstat"><span class="hico">💸</span><span class="hstat-label"><span class="hval">₹1L+</span> Monthly Ad Spend</span></div>
-      <div class="hstat"><span class="hico">🎯</span><span class="hstat-label"><span class="hval">2×</span> Purchases in 1 Month</span></div>
-      <div class="hstat"><span class="hico">🚀</span><span class="hstat-label"><span class="hval">3+</span> Live Projects</span></div>
+      <div class="hstat"><span class="hico">💸</span><span class="hstat-label"><span class="hval">₹17.25L</span> Monthly Ad Spend</span></div>
+      <div class="hstat"><span class="hico">🎯</span><span class="hstat-label"><span class="hval">40%+</span> Lower Cost Per Lead</span></div>
+      <div class="hstat"><span class="hico">🚀</span><span class="hstat-label"><span class="hval">2+</span> Years Experience</span></div>
       <div class="hstat"><span class="hico">🤝</span><span class="hstat-label">Meta &amp; Google Ads</span></div>
     </div>
   </div>
@@ -914,7 +964,7 @@ window.addEventListener('DOMContentLoaded', function(){
 <section id="experience">
   <div class="rv">
     <h2 class="st">My <span>Experience</span></h2>
-    <p class="exi">A journey of continuous growth — from fresh graduate to building real-world tools that people use every day.</p>
+    <p class="exi">From software engineering into performance marketing — managing ad budgets, fixing tracking and turning campaign data into measurable growth for real clients.</p>
   </div>
   <div class="ext">
 
@@ -925,8 +975,7 @@ window.addEventListener('DOMContentLoaded', function(){
         <span class="exper">Nov 2025 &mdash; Present</span>
         <div class="exrole">Performance Marketer</div>
         <div class="exco">Part-Time &middot; AE Marketing's</div>
-        <p class="exdesc">Planning and executing performance-driven digital marketing campaigns across Meta and Google platforms. Managing ad creatives, audience targeting, and budget allocation to maximize ROAS. Continuously monitoring campaign metrics — CTR, CPC, conversion rate — to identify optimisation opportunities and scale winning ad sets. Collaborating closely with creative and strategy teams to deliver campaigns that drive measurable business results.</p>
-        <div class="extags"><span class="extag">Meta Ads</span><span class="extag">Google Ads</span><span class="extag">Audience Targeting</span><span class="extag">Campaign Optimisation</span><span class="extag">Performance Marketing</span><span class="extag">ROAS</span></div>
+        <p class="exdesc">Managing approximately ₹17.25 lakh in monthly ad spend across Meta Ads and Google Ads, planning and launching sales and lead generation campaigns for clients in e-commerce, real estate, construction and consulting. Running A/B tests on ad copy and creative formats across audience segments, and using lead quality, acquisition costs and purchase revenue to decide which campaigns to scale while maintaining profitability. Reviewed consultancy leads by location, found a high share of enquiries from outside the client’s service areas, and refined geographic targeting and lead forms to attract more local prospects at a lower cost.</p><div class="extags"><span class="extag">Meta Ads</span><span class="extag">Google Ads</span><span class="extag">A/B Testing</span><span class="extag">Lead Generation</span><span class="extag">Geo Targeting</span><span class="extag">ROAS</span></div>
       </div>
     </div>
 
@@ -959,7 +1008,7 @@ window.addEventListener('DOMContentLoaded', function(){
 <section id="achievements">
   <div class="rv">
     <h2 class="st">Key <span>Achievements</span></h2>
-    <p class="achi">Real numbers from live campaigns &mdash; every figure below is backed by an ads-dashboard screenshot. Click any thumbnail (or the proof button) to view it full size.</p>
+    <p class="achi">Real numbers from live campaigns &mdash; click any thumbnail or proof button to view the ads-dashboard screenshots behind them.</p>
   </div>
   <div class="achievements-grid">
 
@@ -1053,7 +1102,7 @@ window.addEventListener('DOMContentLoaded', function(){
         <div class="ach-stat">&#8377;1L<span>+</span></div>
       </div>
       <div class="ach-title">Cross-Platform Budget Management</div>
-      <p class="ach-desc">Managed &#8377;1L+ monthly advertising spend across Meta and Google Ads, driving profitable e-commerce growth through continuous optimisation.</p>
+      <p class="ach-desc">Managed &#8377;1L+ monthly advertising spend for an e-commerce client across Meta and Google Ads, driving profitable e-commerce growth through continuous optimisation.</p>
       <!-- Add your screenshot images below: set the src="" on each <img> tag, or add the path in the IMG lookup object in the <script> above -->
       <div class="ach-gallery" data-group="g4">
         <div class="ach-thumb" data-key="meta-budget" data-caption="Meta Ads &mdash; &#8377;57.1K spend">
@@ -1070,7 +1119,35 @@ window.addEventListener('DOMContentLoaded', function(){
         <button type="button" class="ach-proof-btn" data-group="g4">View Proof</button>
       </div>
     </div>
+    <!-- Achievement 5: Lower cost per lead -->
+    <div class="ach-card ach-card-5 rv" style="transition-delay:.4s;grid-column:1/-1">
+      <div class="ach-top">
+        <div class="ach-icon"><svg viewBox="0 0 64 64" fill="none"><path d="M8 12H56L38 34V54L26 46V34L8 12Z" stroke="white" stroke-width="4" stroke-linejoin="round"/></svg></div>
+        <div class="ach-stat">40<span>%+</span></div>
+      </div>
+      <div class="ach-title">Lower Cost Per Lead, Better Lead Quality</div>
+      <p class="ach-desc">Cut cost per lead for a consultancy from &#8377;86&ndash;&#8377;90 to &#8377;45&ndash;&#8377;50 while increasing the share of leads coming from the client’s target locations.</p>
+      <div class="ach-bottom">
+        <div class="extags"><span class="extag">Lead Generation</span><span class="extag">Geo Targeting</span><span class="extag">Meta Ads</span></div>
+        <a href="#case-studies" class="ach-link-btn">Read Case Study</a>
+      </div>
+    </div>
 
+
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="case-studies">
+  <div class="rv">
+    <h2 class="st">Case <span>Studies</span></h2>
+    <p class="csi">Real problems from live ad accounts &mdash; what went wrong, what I found, and how I fixed it.</p>
+  </div>
+  <div class="cs-grid">
+<div class="cs-card rv" style="transition-delay:0.0s"><div class="cs-top"><span class="cs-tag">Lead Generation · Consultancy</span><span class="cs-res">CPL ↓ 40%+</span></div><h3 class="cs-title">Cheap leads that weren’t the right leads</h3><div class="cs-step"><span class="cs-lab">The Problem</span><p>Cost per lead sat at ₹86–₹90, and many enquiries came from people outside the areas the client actually serves.</p></div><div class="cs-step"><span class="cs-lab">What I Found</span><p>Breaking the leads down by location showed a high share coming from outside the service areas — budget was being spent on enquiries that could never convert.</p></div><div class="cs-step cs-fix"><span class="cs-lab">What I Did</span><p>Refined the geographic targeting, tested different lead form setups to attract more local prospects, and judged campaigns on lead quality, not just lead volume.</p></div><div class="cs-step cs-win"><span class="cs-lab">The Result</span><p>Cost per lead fell to ₹45–₹50 (over 40% lower) and a larger share of leads now came from the client’s target locations.</p></div></div>
+<div class="cs-card rv" style="transition-delay:0.1s"><div class="cs-top"><span class="cs-tag">E-commerce · Meta Ads</span><span class="cs-res">ROAS 2.82× → 4.77×</span></div><h3 class="cs-title">Sales campaigns stuck at a 2.82× ROAS</h3><div class="cs-step"><span class="cs-lab">The Problem</span><p>Meta sales campaigns were bringing in purchases, but ROAS was too low to scale spend with confidence.</p></div><div class="cs-step"><span class="cs-lab">What I Found</span><p>Analysing the purchase funnel showed where shoppers dropped off, and one broad audience was seeing the same ads regardless of buying intent.</p></div><div class="cs-step cs-fix"><span class="cs-lab">What I Did</span><p>Tested new ad creatives against each other, split audiences into segments, and moved budget toward the combinations that actually converted.</p></div><div class="cs-step cs-win"><span class="cs-lab">The Result</span><p>ROAS rose from 2.82× to 4.77×, purchase value grew from ₹1.21L to ₹2.19L, and monthly purchases doubled from 32 to 65.</p></div></div>
+<div class="cs-card rv" style="transition-delay:0.2s"><div class="cs-top"><span class="cs-tag">E-commerce · Google Ads</span><span class="cs-res">~5× ROAS at ₹1.35L</span></div><h3 class="cs-title">Scaling Search without losing profitability</h3><div class="cs-step"><span class="cs-lab">The Problem</span><p>Google Search was profitable at a smaller budget, but raising spend risked pulling ROAS down.</p></div><div class="cs-step"><span class="cs-lab">What I Found</span><p>Keyword Planner research and search-term reviews separated high-intent searches from irrelevant ones that were quietly wasting spend.</p></div><div class="cs-step cs-fix"><span class="cs-lab">What I Did</span><p>Built campaigns around high-intent keywords, removed irrelevant search terms, tested ad copy, and raised budgets in steps while watching ROAS.</p></div><div class="cs-step cs-win"><span class="cs-lab">The Result</span><p>Scaled to ₹1.35L in monthly conversion value while holding roughly 5× ROAS.</p></div></div>
+<div class="cs-card rv" style="transition-delay:0.3s"><div class="cs-top"><span class="cs-tag">Tracking · Meta &amp; GA4</span><span class="cs-res">Reliable data</span></div><h3 class="cs-title">Numbers that didn’t match across platforms</h3><div class="cs-step"><span class="cs-lab">The Problem</span><p>Purchases and leads in Meta Ads Manager didn’t line up with Google Analytics 4, making every optimisation decision harder to trust.</p></div><div class="cs-step"><span class="cs-lab">What I Found</span><p>Browser-only tracking was missing events, and some tags weren’t firing consistently.</p></div><div class="cs-step cs-fix"><span class="cs-lab">What I Did</span><p>Audited tags in Google Tag Manager, set up Meta Pixel alongside the Conversions API for server-side events, and checked each event against GA4 before changing campaigns.</p></div><div class="cs-step cs-win"><span class="cs-lab">The Result</span><p>Cleaner, more consistent conversion data — so choices about what to scale or pause rested on numbers I could trust.</p></div></div>
   </div>
 </section>
 
@@ -1244,6 +1321,10 @@ window.addEventListener('DOMContentLoaded', function(){
       </div>
     </div>
 
+    <div class="card card-10"><div class="content"><div class="back"><div class="back-content"><svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="6" fill="white"/><path d="M18 18a20 20 0 0 0 0 28M46 18a20 20 0 0 1 0 28M10 10a32 32 0 0 0 0 44M54 10a32 32 0 0 1 0 44" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg><strong>Meta Pixel &amp; Conversions API</strong><span class="hover-hint">Hover to learn more</span></div></div><div class="front"><div class="img"><div class="circle c1"></div><div class="circle c2"></div><div class="circle c3"></div></div><div class="front-content"><span class="badge">Tracking</span><div class="description"><div class="desc-title">Meta Pixel &amp; Conversions API</div><p class="desc-text">Setting up browser and server-side event tracking so every purchase and lead is captured accurately, improving attribution and the signals campaigns optimise on.</p><div class="desc-tags"><span>Meta Pixel</span><span>Server-Side Events</span><span>Attribution</span></div></div></div></div></div></div>
+    <div class="card card-11"><div class="content"><div class="back"><div class="back-content"><svg viewBox="0 0 64 64" fill="none"><path d="M8 32L32 8H52V28L28 52L8 32Z" stroke="white" stroke-width="4" stroke-linejoin="round"/><circle cx="42" cy="18" r="4" fill="white"/></svg><strong>Google Tag Manager</strong><span class="hover-hint">Hover to learn more</span></div></div><div class="front"><div class="img"><div class="circle c1"></div><div class="circle c2"></div><div class="circle c3"></div></div><div class="front-content"><span class="badge">Tag Management</span><div class="description"><div class="desc-title">Google Tag Manager</div><p class="desc-text">Deploying and auditing tags, triggers and events without touching site code — keeping tracking clean, consistent and ready for GA4 and ad platforms.</p><div class="desc-tags"><span>Tags &amp; Triggers</span><span>Event Tracking</span><span>Debugging</span></div></div></div></div></div></div>
+    <div class="card card-12"><div class="content"><div class="back"><div class="back-content"><svg viewBox="0 0 64 64" fill="none"><path d="M10 14H54V42H30L18 54V42H10V14Z" stroke="white" stroke-width="4" stroke-linejoin="round"/><path d="M22 28H42M22 35H34" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg><strong>Social Media Management</strong><span class="hover-hint">Hover to learn more</span></div></div><div class="front"><div class="img"><div class="circle c1"></div><div class="circle c2"></div><div class="circle c3"></div></div><div class="front-content"><span class="badge">Social</span><div class="description"><div class="desc-title">Social Media Management</div><p class="desc-text">Planning content and keeping messaging consistent across social platforms, aligning organic activity with paid campaigns for a stronger brand presence.</p><div class="desc-tags"><span>Content Planning</span><span>Brand Voice</span><span>Engagement</span></div></div></div></div></div></div>
+
   </div>
 </section>
 
@@ -1310,7 +1391,7 @@ window.addEventListener('DOMContentLoaded', function(){
       <p class="cotag">Have an idea? Let's build something <span>amazing</span> together.</p>
       <p class="coit">I'm open to new opportunities, collaborations, and interesting conversations. Drop me a message!</p>
       <div class="social-btns">
-        <a class="SBtn sb-email" href="/cdn-cgi/l/email-protection#513a30383d3022393622113429303c213d347f323e3c" target="_blank">
+        <a class="SBtn sb-email" href="mailto:gskailash664@gmail.com" target="_blank">
           <div class="sign"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4C504.9 141.3 512 127.1 512 112c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2a63.9 63.9 0 0 1-76.8 0L0 176z"/></svg></div>
           <div class="text">Gmail</div>
         </a>
